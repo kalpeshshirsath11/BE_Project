@@ -1,0 +1,36 @@
+@import "@fontsource/ibm-plex-sans/400.css";
+@import "@fontsource/ibm-plex-sans/500.css";
+@import "@fontsource/ibm-plex-sans/600.css";
+@import "@fontsource/ibm-plex-mono/400.css";
+@import "@fontsource/ibm-plex-mono/500.css";
+
+:root {
+  --color-paper-canvas: #F3F0E8;
+  --color-paper-surface: #FBF9F4;
+  --color-paper-sunken: #E9E5DA;
+
+  --color-ink: #1C2024;
+  --color-ink-muted: #5E6670;
+  --color-ink-faint: #8C949E;
+
+  --color-border-subtle: #CFC9BA;
+  --color-border-strong: #1C2024;
+
+  --color-accent: #0E5A52;
+  --color-accent-hover: #0A453F;
+  --color-accent-tint: #DCE9E6;
+
+  --color-sev-critical: #A12A2A;
+  --color-sev-crit-bg: #F7E8E8;
+  --color-sev-high: #C4621A;
+  --color-sev-high-bg: #FCEFE6;
+  --color-sev-medium: #A88A12;
+  --color-sev-med-bg: #FAF6E3;
+  --color-sev-low: #3F7D4E;
+  --color-sev-low-bg: #EBF4EE;
+
+  --font-sans: "IBM Plex Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+
+  --radius-sharp: 2px;
+}
